@@ -20,7 +20,7 @@ Introduces my professional background, career goals, technical interests, and co
 
 Performed a security audit by reviewing an organization's controls, identifying risks, and documenting recommendations based on security best practices.
 
-- [Conduct a Security Audit](https://github.com/jothish-blip/cybersecurity-portfolio/blob/main/02%20-%20Conduct%20a%20Security%20Audit/README.md)
+- [Conduct a Security Audit](https://github.com/jothish-blip/cybersecurity-portfolio/blob/main/02%20-%20Botium%20Toys%20Security%20Audit/README.md)
 
 ---
 
@@ -72,6 +72,19 @@ Developed a Python automation script to update an IP allow list by reading data 
 
 ---
 
+### 09 · Linux Server Administration & Security Hardening
+
+Built, administered, hardened, monitored, and automated an Ubuntu 26.04.1 LTS ARM64 server in Oracle VirtualBox (`10.10.10.10`) alongside a Kali Linux remote client (`10.10.10.4`), covering user/group/ACL access control, Ed25519 SSH hardening, UFW firewalling, service minimization, `auditd` integrity monitoring, and SHA-256 verified cron backups.
+
+- [Linux Server Administration & Security Hardening](https://github.com/jothish-blip/cybersecurity-portfolio/blob/main/09%20-%20Linux%20Server%20Administration%20%26%20Security%20Hardening/README.md)
+
+---
+
+### 10 · Linux Host-Based SOC Investigation
+
+Conducted a practical SOC Tier 1 host-based investigation on the Ubuntu Linux server, covering volatile forensic collection, controlled adversary event simulation from Kali Linux, SSH authentication & `sudo` analysis, `grep`/`sed`/`awk`/`sort`/`uniq` triage pipelines, socket/process containment, and formal incident reporting.
+
+- [Linux Host-Based SOC Investigation](https://github.com/jothish-blip/cybersecurity-portfolio/blob/main/10%20-%20Linux%20Host-Based%20SOC%20Investigation/README.md)
 
 ## Portfolio Progress
 
@@ -85,6 +98,8 @@ Developed a Python automation script to update an IP allow list by reading data 
 | 06 | Vulnerability Assessment | Completed |
 | 07 | Detection & Response | Completed |
 | 08 | Algorithm for File Updates in Python | Completed |
+| 09 | Linux Server Administration & Security Hardening | Completed |
+| 10 | Linux Host-Based SOC Investigation | Completed |
 
 ---
 
@@ -100,6 +115,8 @@ Developed a Python automation script to update an IP allow list by reading data 
 | Vulnerability Assessment | Authentication, Asset Classification, Threat Modeling, Vulnerability Assessment, Risk Assessment |
 | Detection & Response | Incident Response, Incident Documentation, Packet Analysis, Wireshark, TCPDump, Malware Investigation, IDS Analysis, Suricata |
 | Automation with Python | Python Programming, Automation, Scripting |
+| Linux Server Administration & Security Hardening | Ubuntu Server Administration, Users/Groups/ACLs, OpenSSH Hardening, UFW Firewall, systemd, auditd, Cron & Bash Backup Automation |
+| Linux Host-Based SOC Investigation | Forensic Evidence Acquisition, SSH Auth Log Triage, CLI Log Processing (`grep`, `awk`, `sed`, `sort`, `uniq`), Socket/Process Investigation, SOC L1 Incident Reporting |
 
 ---
 

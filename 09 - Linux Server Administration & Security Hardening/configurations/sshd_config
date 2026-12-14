@@ -1,0 +1,12 @@
+# OpenSSH Server Hardening Drop-in Configuration
+# Deployed at: /etc/ssh/sshd_config.d/99-hardening.conf on Ubuntu (10.10.10.10)
+# Validated with: sudo sshd -t && sudo sshd -T
+
+PermitRootLogin no
+PasswordAuthentication no
+PubkeyAuthentication yes
+MaxAuthTries 3
+AllowUsers vboxuser soc_analyst
+X11Forwarding no
+ClientAliveInterval 300
+ClientAliveCountMax 2
