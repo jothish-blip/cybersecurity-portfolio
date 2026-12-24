@@ -1,12 +1,14 @@
 # Cybersecurity Portfolio
 
-This repository documents my cybersecurity learning through hands-on portfolio activities completed as part of the Google Cybersecurity Professional Certificate. Each project demonstrates practical skills developed through labs, technical exercises, and security investigations.
+This repository documents my hands-on cybersecurity projects, labs, technical exercises, and security investigations. Each project demonstrates practical skills developed through realistic scenarios, systems administration, and incident analysis.
 
-As I continue progressing through the certificate, this repository will be updated with additional portfolio activities that reflect my learning and practical experience.
+As I continue building and practicing, this repository will be updated with additional projects that reflect my applied security skills and practical experience.
+
+**Live Portfolio Website:** [https://www.webjothishanalyst.site/](https://www.webjothishanalyst.site/)
 
 ---
 
-## Portfolio Activities
+## Projects
 
 ### 01 · Professional Cybersecurity Statement
 
@@ -86,9 +88,9 @@ Conducted a practical SOC Tier 1 host-based investigation on the Ubuntu Linux se
 
 - [Linux Host-Based SOC Investigation](https://github.com/jothish-blip/cybersecurity-portfolio/blob/main/10%20-%20Linux%20Host-Based%20SOC%20Investigation/README.md)
 
-## Portfolio Progress
+## Project Index
 
-| No. | Portfolio Activity | Status |
+| No. | Project | Status |
 |:---:|--------------------------------------|:-----------:|
 | 01 | Professional Cybersecurity Statement | Completed |
 | 02 | Conduct a Security Audit | Completed |
@@ -105,7 +107,7 @@ Conducted a practical SOC Tier 1 host-based investigation on the Ubuntu Linux se
 
 ## Skills Demonstrated
 
-| Portfolio Activity | Skills & Knowledge |
+| Project | Skills & Knowledge |
 |--------------------------------------|------------------------------------------------------------------------------------------------------------------------------|
 | Professional Cybersecurity Statement | Professional Communication, Technical Writing |
 | Conduct a Security Audit | Information Security, Security Auditing, NIST Cybersecurity Framework (CSF), NIST Risk Management Framework (RMF), CIA Triad |

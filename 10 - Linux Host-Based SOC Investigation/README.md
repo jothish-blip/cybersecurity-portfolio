@@ -2,7 +2,9 @@
 
 Practical L1 SOC host-based investigation conducted on the hardened **Ubuntu 26.04.1 LTS** server (`10.10.10.10`) using **Kali Linux** (`10.10.10.4`) inside **Oracle VirtualBox** (`labnet` `10.10.10.0/24`) for controlled adversary event simulation.
 
-This project complements **Activity 07 (Detection & Response)**—which focused on network packet captures and Suricata alerts—by demonstrating live Linux host evidence preservation, SSH authentication log forensics, CLI text-processing pipelines, process/socket triage, and L1 incident reporting.
+This project complements **Project 07 (Detection & Response)**—which focused on network packet captures and Suricata alerts—by demonstrating live Linux host evidence preservation, SSH authentication log forensics, CLI text-processing pipelines, process/socket triage, and L1 incident reporting.
+
+**Live Portfolio Website:** [https://www.webjothishanalyst.site/](https://www.webjothishanalyst.site/)
 
 ---
 

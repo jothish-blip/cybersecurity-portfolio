@@ -2,6 +2,8 @@
 
 Hands-on Linux system administration, security hardening, monitoring, and automation project built on an **Ubuntu 26.04.1 LTS** target server (`10.10.10.10`) and a **Kali Linux** remote SSH client (`10.10.10.4`) inside **Oracle VirtualBox** (`labnet` NAT Network `10.10.10.0/24`).
 
+**Live Portfolio Website:** [https://www.webjothishanalyst.site/](https://www.webjothishanalyst.site/)
+
 ---
 
 ## Project Structure
